@@ -1,3 +1,3 @@
 import sys
 import time
-print ("Hello Kitty")
+print ("Good day & Hello Kitty")
